@@ -1,0 +1,156 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+.title {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.title h3 {
+    margin: 0;
+}
+
+.cake_main_container {
+    width: 100%;
+    min-height: 200px;
+    background-color: #393939;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cake_container {
+    max-width: 200px;
+    background-color: rgb(49, 49, 49);
+    border-radius: 10px;
+    padding: 10px 10px 20px;
+    margin-bottom: 50px;
+    text-align: center;
+    border: 1px solid #ccc;
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+
+.cake_container:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+    background-color: #3a3a3a;
+}
+
+
+.cake_name {
+    margin-top: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+
+.quantity-btn {
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quantity-btn:hover {
+    background-color: #ff4a3d;
+    transform: scale(1.1);
+}
+
+
+.quantity-number {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.like_cart {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+.like button, .cart button {
+    background-color: #2e2d2d;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.like button:hover, .cart button:hover {
+    background-color: #ff6f61;
+    transform: scale(1.05);
+}
+
+
+.like button h5, .cart button h5 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+}
+
+.main {
+    background-color: rgb(21, 21, 21);
+    padding-top: 30px;
+    padding-bottom: 100px;
+}
+
+
+.empty-cart {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.empty-cart h3 {
+    font-size: 24px;
+    color: #555;
+}
+
+.empty-cart p {
+    font-size: 18px;
+    color: #777;
+}
+
+.editproduct_title {
+    margin-left: 40px;
+    margin-top: 30px;
+}

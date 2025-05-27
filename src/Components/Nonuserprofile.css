@@ -1,0 +1,60 @@
+.nonuser-container {
+  background: linear-gradient(90deg, #000, #444);
+  min-height: 100vh;
+  padding-top: 80px; /* To avoid overlap with fixed header */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-card {
+  background: #393535;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(255, 111, 97, 0.3);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  color: #333;
+}
+
+.profile-card h2 {
+  color: #ff6f61;
+  margin-bottom: 25px;
+  font-size: 2rem;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.action-box p {
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.action-box button {
+  width: 100%;
+  padding: 12px 0;
+  background-color: #ff6f61;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.15s ease;
+}
+
+.action-box button:hover {
+  background-color: #e03e2f;
+  transform: scale(1.05);
+}
+
+.action-box button:active {
+  transform: scale(1);
+}

@@ -1,0 +1,62 @@
+.menu {
+    text-align: center;
+    margin-top: 100px;
+    background-color: black;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 50px;
+    margin-top: -30px;
+}
+
+.menu h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.menu p {
+    font-size: 1.2rem;
+    color: #ccc;
+}
+.first_row{
+    display: inline-flex;
+
+}
+.second_row{
+    display: inline-flex;
+
+}
+.cake_type_main_container{
+    margin-right: 60px;
+    margin-left: 10px;
+   
+}
+.link{
+    text-decoration: none;
+}
+.menu h1{
+    color: rgb(122, 119, 119);
+    color: rgb(122, 119, 119);
+}
+.title {
+    margin-top: 80px;
+    text-align: center;
+    color: #fff;
+    
+  }
+  
+  .wedding-quote {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #ccc;
+    margin-top: 20px;
+  }
+  
+  .quote-highlight {
+    color: #ff6f61; 
+    font-weight: bold;
+    font-style: italic;
+  }
+  .main{
+    background-color: rgb(21, 21, 21);
+    padding-top: 30px;
+    padding-bottom: 100px;
+  }

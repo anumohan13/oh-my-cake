@@ -1,0 +1,80 @@
+
+.Details_cake_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  width: 80%;
+  max-width: 1000px;
+  margin-top: 130px;
+}
+
+.Details_cake_container img {
+  border-radius: 8px;
+  width: 250px; 
+  height: 250px;
+  object-fit: cover;
+  margin-right: 30px;
+}
+
+
+.Details_cake_name {
+  flex: 1;
+  color: #333;
+}
+
+.Details_cake_name h3 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #5f6368;
+}
+
+.Details_cake_name p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 10px 0;
+  color: #777;
+}
+
+.Details_cake_name p:first-of-type {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #5f6368;
+}
+
+.Details_cake_name p:nth-child(2) {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #ff5722;
+}
+
+
+.Details_cake_name p:last-of-type {
+  font-style: italic;
+  color: #555;
+  max-width: 600px; 
+}
+
+
+@media (max-width: 768px) {
+  .Details_cake_container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .Details_cake_container img {
+    margin-bottom: 20px;
+  }
+
+  .Details_cake_name h3 {
+    font-size: 1.8rem;
+  }
+
+  .Details_cake_name p {
+    font-size: 1rem;
+  }
+}
