@@ -11,7 +11,7 @@ function AboutUs() {
     <div className="about-us">
       
       <header className="about-us-header">
-        <h1>Welcome to Oh My Cak!</h1>
+        <h1>Welcome to Oh My Cake!</h1>
         <p>
           Premium Quality, Hand-made, Superb new products, and competitive pricing create customers who just want to eat ohmycake.in. Ohmycake.in services the best hotels, restaurants, cafes, caterers, and other establishments where premium quality and fresh products count.
         </p>
